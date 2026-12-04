@@ -5,7 +5,7 @@ Utilitários para agentes de IA
 
 Organizadas por área em `skills/<área>/<skill>`. Para instalar uma skill no Claude Code, copie a pasta dela (a que tem o `SKILL.md`) para `~/.claude/skills/`.
 
-### Vídeo — edição e criação
+### Vídeo e imagem — edição e criação
 
 | Skill | Para quê |
 |---|---|
@@ -14,6 +14,7 @@ Organizadas por área em `skills/<área>/<skill>`. Para instalar uma skill no Cl
 | [manim-explainer-video](skills/video/manim-explainer-video) | Vídeo didático estilo 3Blue1Brown com Manim e narração |
 | [yt-dlp](skills/video/yt-dlp) | Baixa vídeo, trecho, áudio, legendas, capítulos e miniatura de links (YouTube e outros), com preparo do runtime JS que o YouTube exige |
 | [imagemagick](skills/video/imagemagick) | Miniatura de YouTube pronta e receitas de imagem: redimensionar, converter, comprimir, texto, grade, GIF e lotes |
+| [gerar-imagem](skills/video/gerar-imagem) | Gera e edita imagens por IA: Nano Banana (Gemini) por padrão, ou OpenAI, FLUX, Ideogram, Recraft (SVG) via fal/Replicate e ComfyUI próprio |
 
 ### Engenharia de software
 
