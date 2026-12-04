@@ -1,0 +1,52 @@
+{
+  "_leia": "Padrões da skill produtor-de-video. Cada projeto tem um video.config.json só com o que muda (a sabatina escreve). Chaves de API ficam no ambiente ou num .env do projeto, nunca aqui.",
+
+  "idioma": "pt-BR",
+
+  "motor": "hyperframes",
+  "_motores": "hyperframes (cenas em HTML/GSAP geradas por Python) · manim (delega à skill manim-explainer-video) · misto (Manim para as cenas de explicação, HyperFrames para o resto)",
+
+  "estilo": "documentario-historico",
+  "_estilos": "pasta em assets/estilos/<nome>/ (estilo.css + estilo.json) ou um estilo do projeto em estilo/<nome>/",
+
+  "video": {"largura": 1920, "altura": 1080, "fps": 30, "duracao_alvo_min": 6},
+
+  "final": {"tipo": "fim", "_tipos": "fim · continua (só 'continua…', sem chamada) · creditos · nenhum"},
+  "chamadas_youtube": false,
+
+  "mapas": {"um_por_cena": false, "malha": "ibge", "rua_provedor": "esri-ruas"},
+
+  "imagens": {
+    "fotos_reais": true,
+    "geradas": true,
+    "modelo_gemini": "gemini-3-pro-image",
+    "licencas_aceitas": ["cc0", "pdm", "public domain", "by", "by-sa"],
+    "credito_na_tela": true
+  },
+
+  "audio": {
+    "trilha_pasta": "assets/trilha",
+    "trilha_volume": 0.2,
+    "sfx": true,
+    "sfx_fonte": "openverse-freesound"
+  },
+
+  "tts": {
+    "provedor": "gemini",
+    "ordem_auto": ["gemini", "elevenlabs", "openai", "edge"],
+    "alinhamento": "auto",
+    "whisper_modelo": "small",
+    "gemini": {
+      "modelo": "gemini-3.8-flash-tts",
+      "voz": "Iapetus",
+      "estilo": "Narre em português do Brasil, com sotaque brasileiro natural, voz firme e clara, ritmo ágil."
+    },
+    "elevenlabs": {"voz_id": "", "modelo": "eleven_multilingual_v2", "idioma": "pt", "estabilidade": 0.45, "similaridade": 0.8, "estilo": 0.15, "velocidade": 1.0, "speaker_boost": true},
+    "openai": {"modelo": "gpt-4o-mini-tts", "voz": "onyx", "instrucoes": "Fale em português do Brasil, com sotaque brasileiro.", "velocidade": 1.0},
+    "edge": {"voz": "pt-BR-AntonioNeural", "rate": "+0%"},
+    "comando": {"_exemplo": "piper --model ~/modelos/pt_BR-faber-medium.onnx --output_file {saida} < {texto}", "cmd": "", "ext": "wav"},
+    "pronuncia": {}
+  },
+
+  "revisao": {"quadros_por_cena": 3, "folha_contato": true, "reassistir_final": true}
+}

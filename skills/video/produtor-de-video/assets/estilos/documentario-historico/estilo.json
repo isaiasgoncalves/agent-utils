@@ -1,0 +1,20 @@
+{
+  "nome": "Documentário histórico",
+  "resumo": "Papel envelhecido, molduras douradas, cópias impressas com legenda, carimbos, letreiro de data datilografado, mapas de atlas antigo. Serifas EB Garamond (texto) e Playfair Display (títulos). Grão de filme por cima.",
+  "fontes": {"texto": "'EB Garamond',Georgia,serif", "titulo": "'Playfair Display',Georgia,serif"},
+  "paleta": {"tinta": "#1d140a", "papel": "#efe4c8", "vermelho": "#8e2b1f", "ouro": "#b8913a",
+             "series": ["#8fa67a", "#a3392c", "#d9a23e", "#8b5e34", "#cf6f35", "#6b5592", "#e9d9ae"]},
+  "mapa": {"mar": "#b9c6bf", "terra": "#e6d8b6", "tinta": "#3b2c1c", "ondas": true, "papel": true, "vinheta": true,
+           "fonte_cidade": "EB Garamond", "fonte_regiao": "Playfair Display"},
+  "rua": {"saturacao": 30, "tingir": "#8a6a3a", "tingir_pct": 16},
+  "grao": {"arquivo": "grao.png", "opacidade": 0.10},
+  "fade_cena": 0.22,
+  "ilustracao": {
+    "retrato": "Museum-quality 19th-century academic oil painting, visible brush strokes, craquelure, warm varnish, dramatic chiaroscuro, dark background.",
+    "foto_arquivo": "Black-and-white archival press photograph, 1960s documentary look, heavy film grain, slightly faded.",
+    "cedula": "Flat high-resolution scan of an engraved banknote, intaglio printing, guilloché patterns, decorative borders, serial numbers. No real person.",
+    "bandeira": "Vexillological illustration of a flag, highly detailed heraldry, slight fabric texture and gentle wave, flag fills the whole frame, no text outside the flag, no pole, 3:2 aspect.",
+    "gravura": "Detailed 18th-century copperplate engraving, cross-hatching, sepia ink on aged paper."
+  },
+  "som": {"carimbo": "rubber stamp", "typing": "typewriter typing", "whoosh-short": "swoosh fast", "impacto": "cinematic boom impact"}
+}

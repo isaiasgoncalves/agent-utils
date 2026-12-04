@@ -1,0 +1,19 @@
+{
+  "nome": "Moderno limpo",
+  "resumo": "Explicativo contemporâneo: fundo escuro liso, cartões claros com cantos suaves, uma cor de destaque, tipografia sem serifa (Inter no texto, Montserrat nos títulos). Sem grão. Bom para ciência, tecnologia, economia atual.",
+  "fontes": {"texto": "'Inter',Arial,sans-serif", "titulo": "'Montserrat',Arial,sans-serif"},
+  "paleta": {"tinta": "#0f1720", "papel": "#f5f7fa", "vermelho": "#e5484d", "ouro": "#f5a524",
+             "series": ["#3b82f6", "#f5a524", "#10b981", "#e5484d", "#8b5cf6", "#06b6d4", "#94a3b8"]},
+  "mapa": {"mar": "#dfe7ee", "terra": "#f3f4f6", "tinta": "#334155", "ondas": false, "papel": false, "vinheta": false,
+           "fonte_cidade": "Inter", "fonte_regiao": "Montserrat"},
+  "rua": {"saturacao": 0, "tingir": "#1e293b", "tingir_pct": 8},
+  "grao": null,
+  "fade_cena": 0.18,
+  "ilustracao": {
+    "retrato": "Editorial digital illustration, clean shapes, soft studio lighting, muted modern palette, plain background.",
+    "foto_arquivo": "Realistic contemporary documentary photograph, natural light, shallow depth of field.",
+    "objeto": "Product-style photograph of a single object on a seamless light grey background, soft shadow.",
+    "infografico": "Clean flat vector infographic illustration, no text, generous whitespace."
+  },
+  "som": {"carimbo": "ui click pop", "typing": "keyboard typing", "whoosh-short": "swoosh fast", "impacto": "soft cinematic hit"}
+}
