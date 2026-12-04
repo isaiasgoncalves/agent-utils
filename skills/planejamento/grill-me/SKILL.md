@@ -40,7 +40,7 @@ Redija a pergunta de modo que "sim" aceite a sua recomendação. Assim o usuári
 
 ## Término
 
-A sessão termina quando a fronteira está vazia: todos os ramos visitados e nada assumido em silêncio. **Não aja** sobre o que foi decidido até o usuário confirmar que o entendimento é compartilhado. Depois da confirmação, ofereça (sem criar arquivo, a menos que ele peça) um resumo curto das decisões. Se a decisão for de alto impacto, mencione que o `painel-de-personas` pode olhá-la por outros ângulos.
+A sessão termina quando a fronteira está vazia: todos os ramos visitados e nada assumido em silêncio. **Não aja** sobre o que foi decidido até o usuário confirmar que o entendimento é compartilhado. Depois da confirmação, ofereça (sem criar arquivo, a menos que ele peça) um resumo curto das decisões.
 
 Não escreva arquivos nem deixe estado: o resultado é a ideia mais clara na cabeça do usuário.
 
