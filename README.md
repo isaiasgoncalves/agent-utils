@@ -23,6 +23,14 @@ Organizadas por área em `skills/<área>/<skill>`. Para instalar uma skill no Cl
 | [tech-lead](skills/engenharia-de-software/tech-lead) | Revisão de código, arquitetura e design OO |
 | [product-owner](skills/engenharia-de-software/product-owner) | Visão, requisitos, testes de uso e backlog de um produto |
 | [ui-ux-designer](skills/engenharia-de-software/ui-ux-designer) | Crítica e redesign de interfaces |
+| [writing-for-agents](skills/engenharia-de-software/writing-for-agents) | Escreve e revisa documentos que agentes leem (skills, prompts, CLAUDE.md, specs): ponteiros, hierarquia, critérios de conclusão e poda |
+
+### Planejamento e decisão
+
+| Skill | Para quê |
+|---|---|
+| [grill-me](skills/planejamento/grill-me) | Entrevista em rodadas, com resposta recomendada, até fechar todos os ramos de um plano ou decisão |
+| [to-questionnaire](skills/planejamento/to-questionnaire) | Transforma o que só outra pessoa sabe responder em questionário editável, com e-mail curto de envio |
 
 ### Aprendizado
 
@@ -31,3 +39,7 @@ Organizadas por área em `skills/<área>/<skill>`. Para instalar uma skill no Cl
 | [mestre](skills/aprendizado/mestre) | Aula completa até um objetivo, com repositório `conhecimento/` em Obsidian |
 | [obsidian-course-builder](skills/aprendizado/obsidian-course-builder) | Curso de vários meses montado como vault do Obsidian |
 | [pdf-aula-para-vault](skills/aprendizado/pdf-aula-para-vault) | PDFs de aula convertidos em markdown fiel no vault |
+
+## Créditos
+
+`grill-me`, `to-questionnaire` e `writing-for-agents` são adaptações de [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, © 2026 Matt Pocock); cada pasta traz o `LICENSE` original.
